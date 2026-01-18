@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daily Code — Dark Mode</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Inside <body>, after the header -->
+<div id="secretModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>Enter  your name</h2>
+    <input type="password" id="secretInput" placeholder="name" />
+    <div class="modal-actions">
+      <button id="secretSubmit" class="btn btn-primary">Submit</button>
+      <button id="secretClose" class="btn btn-ghost">Cancel</button>
+    </div>
+  </div>
+</div>
+
+  <div class="bg-grid"></div>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true"></div>
+      <h1 class="brand-title">Daily Code</h1>
+    </div>
+    <button id="themeToggle" class="btn btn-ghost" aria-label="Toggle theme">
+      <span class="icon-moon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main class="main">
+    <section class="card glass fade-in">
+      <div class="card-header">
+        <h2 class="card-title">Your code for today</h2>
+        <p class="card-subtitle">A new code unlocks every 24 hours per device.</p>
+      </div>
+
+      <div class="code-display pulse">
+        <span id="codeText" class="mono"></span>
+        <button id="copyBtn" class="btn btn-primary btn-sm" aria-label="Copy code">
+          <span class="icon-copy" aria-hidden="true"></span> Copy
+        </button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="countdown">
+        <p class="countdown-label">Next code available in:</p>
+        <div class="countdown-grid">
+          <div class="countdown-item">
+            <span id="hours" class="countdown-value">00</span>
+            <span class="countdown-unit">hours</span>
+          </div>
+          <div class="countdown-item">
+            <span id="minutes" class="countdown-value">00</span>
+            <span class="countdown-unit">minutes</span>
+          </div>
+          <div class="countdown-item">
+            <span id="seconds" class="countdown-value">00</span>
+            <span class="countdown-unit">seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tips">
+        <p class="tip">
+          <span class="icon-info" aria-hidden="true"></span>
+          <i>Codes are device-specific and refresh every 24 hours.</i>
+          
+         <i>Only you and the admin know the code that will appear to you.</i>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Daily Code. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
